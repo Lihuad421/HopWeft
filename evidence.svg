@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="358" viewBox="0 0 1080 358" role="img" aria-labelledby="title desc">
+<title id="title">Why the bridge changes the winning pair</title>
+<desc id="desc">The designer’s name connects the pier to a biography instead of a similarly named river.</desc>
+<rect x="0" y="0" width="1080" height="358" rx="20" fill="#112638"/>
+<text x="42" y="46" font-size="18" fill="#8CD8C3" text-anchor="start" font-family="Consolas, monospace" font-weight="700">HOPWEFT    /    EXAMPLE 01</text>
+<text x="42" y="94" font-size="31" fill="#FAF7EF" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-weight="700">Which river crosses the hometown of the Lark Pier engineer?</text>
+<rect x="42" y="137" width="379" height="160" rx="12" fill="#FBF6EB"/>
+<text x="63" y="171" font-size="16" fill="#37695C" text-anchor="start" font-family="Consolas, monospace" font-weight="700">01   /   QUESTION MATCH</text>
+<text x="63" y="210" font-size="28" fill="#143948" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-weight="700">Lark Pier</text>
+<text x="63" y="245" font-size="21" fill="#243847" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-weight="400">“The old bridge was rebuilt to</text>
+<text x="63" y="272" font-size="21" fill="#243847" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-weight="400">plans by engineer Mina Dove.”</text>
+<rect x="663" y="126" width="375" height="109" rx="12" fill="#98E0C7"/>
+<text x="685" y="157" font-size="16" fill="#204D43" text-anchor="start" font-family="Consolas, monospace" font-weight="700">02   /   LINKED EVIDENCE</text>
+<text x="685" y="188" font-size="26" fill="#153E3D" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-weight="700">Mina Dove</text>
+<text x="685" y="216" font-size="19" fill="#1F4946" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-weight="400">Rill, a city on the river Sen</text>
+<rect x="663" y="254" width="375" height="58" rx="9" fill="#233D51"/>
+<text x="683" y="290" font-size="21" fill="#D2DDE3" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-weight="700">Lark River</text>
+<text x="1016" y="289" font-size="16" fill="#FFB794" text-anchor="end" font-family="Consolas, monospace" font-weight="700">DECOY</text>
+<path d="M421 195 H644 M633 185 L644 195 L633 205" fill="none" stroke="#99E8D4" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="533" y="177" font-size="18" fill="#A0E5D4" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="400">named in text</text>
+<path d="M421 243 C512 243 518 283 641 283" stroke="#8DA0AE" stroke-width="2.5" stroke-dasharray="7 7" fill="none"/>
+<text x="534" y="308" font-size="17" fill="#ACC1CF" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="400">lexical overlap</text>
+<text x="43" y="335" font-size="17" fill="#F8CDA6" text-anchor="start" font-family="Consolas, monospace" font-weight="700">PAIR MARGIN   +6.13</text>
+</svg>
