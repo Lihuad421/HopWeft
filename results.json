@@ -1,0 +1,163 @@
+{
+  "train": 12000,
+  "dev": 7405,
+  "metrics": {
+    "BM25": {
+      "exact": 0.359217,
+      "both_found": 2660,
+      "doc_recall": 0.654288,
+      "by_type": {
+        "bridge": {
+          "n": 5918,
+          "exact": 0.363129
+        },
+        "comparison": {
+          "n": 1487,
+          "exact": 0.343645
+        }
+      }
+    },
+    "text_only_refit": {
+      "exact": 0.653477,
+      "both_found": 4839,
+      "doc_recall": 0.807698,
+      "by_type": {
+        "bridge": {
+          "n": 5918,
+          "exact": 0.584319
+        },
+        "comparison": {
+          "n": 1487,
+          "exact": 0.928716
+        }
+      }
+    },
+    "simple_mention_refit": {
+      "exact": 0.787441,
+      "both_found": 5831,
+      "doc_recall": 0.881094,
+      "by_type": {
+        "bridge": {
+          "n": 5918,
+          "exact": 0.771544
+        },
+        "comparison": {
+          "n": 1487,
+          "exact": 0.850706
+        }
+      }
+    },
+    "HopWeft": {
+      "exact": 0.842944,
+      "both_found": 6242,
+      "doc_recall": 0.913032,
+      "by_type": {
+        "bridge": {
+          "n": 5918,
+          "exact": 0.82173
+        },
+        "comparison": {
+          "n": 1487,
+          "exact": 0.927371
+        }
+      }
+    },
+    "paired_vs_refit": {
+      "improved": 1612,
+      "regressed": 209,
+      "delta": 0.189467,
+      "bootstrap_95": [
+        0.18001,
+        0.199865
+      ],
+      "example_win_ids": [
+        "5a8c7595554299585d9e36b6",
+        "5a85ea095542994775f606a8",
+        "5a87ab905542996e4f3088c1"
+      ],
+      "example_loss_ids": [
+        "5ac23ff0554299636651994d",
+        "5ae0361155429925eb1afc2c",
+        "5ab2d3df554299194fa9352c"
+      ]
+    },
+    "paired_vs_simple_mention": {
+      "improved": 579,
+      "regressed": 168,
+      "delta": 0.055503,
+      "bootstrap_95": [
+        0.048211,
+        0.06266
+      ]
+    }
+  },
+  "features": [
+    "bm25_sum",
+    "bm25_floor",
+    "title_hits",
+    "both_named",
+    "title_recall",
+    "phrase_share",
+    "query_union",
+    "weaker_gain",
+    "lexical_overlap",
+    "sentence_peak",
+    "intro_gain",
+    "mention",
+    "bidirectional",
+    "thin_link",
+    "source_anchor",
+    "target_gain",
+    "witness_overlap",
+    "answer_side",
+    "ungrounded_fanout"
+  ],
+  "weights": [
+    0.5008278,
+    -0.3585806,
+    1.3863171,
+    3.7411949,
+    0.1472589,
+    8.1797551,
+    2.5348347,
+    5.2564493,
+    5.8465638,
+    -3.1739848,
+    2.9680537,
+    0.9749862,
+    -2.9532029,
+    1.6840093,
+    -1.125309,
+    2.3072903,
+    2.1607018,
+    4.781962,
+    0.2125109
+  ],
+  "ablation_weights": [
+    0.7586583,
+    -0.6012304,
+    2.8124142,
+    0.8933755,
+    -0.4815797,
+    7.2996027,
+    3.0289114,
+    5.066185,
+    11.2109562,
+    -3.0003941,
+    3.5377518
+  ],
+  "binary_weights": [
+    0.7473168,
+    -0.7131173,
+    1.3692057,
+    2.2969508,
+    -0.1096227,
+    7.9527598,
+    4.2776127,
+    7.9215217,
+    7.4314774,
+    -5.1435869,
+    3.9896838,
+    4.1475893
+  ]
+}
